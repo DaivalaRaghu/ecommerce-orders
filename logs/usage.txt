@@ -1,0 +1,4 @@
+8.0K	./completed
+4.0K	./pending
+12K	./logs
+32K	.

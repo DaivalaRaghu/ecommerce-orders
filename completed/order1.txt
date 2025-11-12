@@ -1,0 +1,10 @@
+Order001 - Laptop - 2pcs
+Order002 - Mouse - 5pcs
+Order003 - Keyboard - 3pcs
+Order004 - Monitor - 1pcs
+Order005 - USB Cable - 10pcs
+Order006 - Charger - 4pcs
+Order007 - Headphones - 2pcs
+Order008 - Webcam - 1pcs
+Order009 - Pen Drive - 6pcs
+Order010 - Hard Disk - 2pcs
